@@ -21,15 +21,15 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Outfit",
+      provider: fontProviders.google(),
       cssVariable: "--font-outfit",
       weights: [400, 600, 700],
       styles: ["normal"],
     },
     {
-      provider: fontProviders.google(),
       name: "Young Serif",
+      provider: fontProviders.google(),
       cssVariable: "--font-young-serif",
       weights: [400],
       styles: ["normal"],

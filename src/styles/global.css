@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme inline {
+  --font-outfit: var(--font-outfit);
+  --font-young-serif: var(--font-young-serif);
+}
+
 @theme {
   --color-theme-nutmeg: hsl(14, 45%, 36%);
   --color-theme-dark-raspberry: hsl(332, 51%, 32%);
@@ -9,7 +14,4 @@
   --color-theme-light-grey: hsl(30, 18%, 87%);
   --color-theme-wenge-brown: hsl(30, 10%, 34%);
   --color-theme-dark-charcoal: hsl(24, 5%, 18%);
-
-  --font-outfit: Outfit, sans-serif;
-  --font-young-serif: "Young Serif", sans-serif;
 }
